@@ -8,6 +8,7 @@
             bool isContinue = true;
 
             do
+            {
                 Console.WriteLine("Enter the question number (1-3)");
 
                 try
