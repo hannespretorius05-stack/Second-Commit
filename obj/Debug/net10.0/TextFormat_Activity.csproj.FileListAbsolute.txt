@@ -1,0 +1,14 @@
+C:\Users\lab_services_student\source\repos\TextFormat_Activity\TextFormat_Activity\bin\Debug\net10.0\TextFormat_Activity.exe
+C:\Users\lab_services_student\source\repos\TextFormat_Activity\TextFormat_Activity\bin\Debug\net10.0\TextFormat_Activity.deps.json
+C:\Users\lab_services_student\source\repos\TextFormat_Activity\TextFormat_Activity\bin\Debug\net10.0\TextFormat_Activity.runtimeconfig.json
+C:\Users\lab_services_student\source\repos\TextFormat_Activity\TextFormat_Activity\bin\Debug\net10.0\TextFormat_Activity.dll
+C:\Users\lab_services_student\source\repos\TextFormat_Activity\TextFormat_Activity\bin\Debug\net10.0\TextFormat_Activity.pdb
+C:\Users\lab_services_student\source\repos\TextFormat_Activity\TextFormat_Activity\obj\Debug\net10.0\TextFormat_Activity.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lab_services_student\source\repos\TextFormat_Activity\TextFormat_Activity\obj\Debug\net10.0\TextFormat_Activity.AssemblyInfoInputs.cache
+C:\Users\lab_services_student\source\repos\TextFormat_Activity\TextFormat_Activity\obj\Debug\net10.0\TextFormat_Activity.AssemblyInfo.cs
+C:\Users\lab_services_student\source\repos\TextFormat_Activity\TextFormat_Activity\obj\Debug\net10.0\TextFormat_Activity.csproj.CoreCompileInputs.cache
+C:\Users\lab_services_student\source\repos\TextFormat_Activity\TextFormat_Activity\obj\Debug\net10.0\TextFormat_Activity.dll
+C:\Users\lab_services_student\source\repos\TextFormat_Activity\TextFormat_Activity\obj\Debug\net10.0\refint\TextFormat_Activity.dll
+C:\Users\lab_services_student\source\repos\TextFormat_Activity\TextFormat_Activity\obj\Debug\net10.0\TextFormat_Activity.pdb
+C:\Users\lab_services_student\source\repos\TextFormat_Activity\TextFormat_Activity\obj\Debug\net10.0\TextFormat_Activity.genruntimeconfig.cache
+C:\Users\lab_services_student\source\repos\TextFormat_Activity\TextFormat_Activity\obj\Debug\net10.0\ref\TextFormat_Activity.dll
