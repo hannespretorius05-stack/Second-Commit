@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\lab_services_student\\source\\repos\\TextFormat_Activity\\TextFormat_Activity\\TextFormat_Activity.csproj": {}
+    "C:\\Users\\lab_services_student\\Desktop\\Second-Commit\\TextFormat_Activity.csproj": {}
   },
   "projects": {
-    "C:\\Users\\lab_services_student\\source\\repos\\TextFormat_Activity\\TextFormat_Activity\\TextFormat_Activity.csproj": {
+    "C:\\Users\\lab_services_student\\Desktop\\Second-Commit\\TextFormat_Activity.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\lab_services_student\\source\\repos\\TextFormat_Activity\\TextFormat_Activity\\TextFormat_Activity.csproj",
+        "projectUniqueName": "C:\\Users\\lab_services_student\\Desktop\\Second-Commit\\TextFormat_Activity.csproj",
         "projectName": "TextFormat_Activity",
-        "projectPath": "C:\\Users\\lab_services_student\\source\\repos\\TextFormat_Activity\\TextFormat_Activity\\TextFormat_Activity.csproj",
+        "projectPath": "C:\\Users\\lab_services_student\\Desktop\\Second-Commit\\TextFormat_Activity.csproj",
         "packagesPath": "C:\\Users\\lab_services_student\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\lab_services_student\\source\\repos\\TextFormat_Activity\\TextFormat_Activity\\obj\\",
+        "outputPath": "C:\\Users\\lab_services_student\\Desktop\\Second-Commit\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -45,7 +45,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.100"
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net10.0": {
@@ -66,7 +66,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.103/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.200/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",

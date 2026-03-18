@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TextFormat_Activity")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8edd6db22aedf0a29745abb4bb727822b8e6eb4c")]
 [assembly: System.Reflection.AssemblyProductAttribute("TextFormat_Activity")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TextFormat_Activity")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
